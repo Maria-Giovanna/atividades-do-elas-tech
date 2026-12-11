@@ -29,7 +29,7 @@ package org.example.exerciciosDasAulas.testesUnitarios;
  *    reconferir tudo a cada mudança. O teste unitário confere sozinho e avisa na hora.
  *
  *  - Detetive de Código: qual anotação ela esqueceu?
- *    Resposta: A anotação @Test em cima do método.
+ *    Resposta: A anotação @Test em cima do metodo.
  *
  *  - Por que só fazemos o Refactor depois que o teste ficou Verde?
  *    Resposta: Porque com o teste verde a gente tem a garantia de que o código funciona.
@@ -38,11 +38,41 @@ package org.example.exerciciosDasAulas.testesUnitarios;
  *
  * ATIVIDADE PRÁTICA: a classe está em CalculadoraDesconto.java e os testes em
  * src/test/java/org/example/exerciciosDasAulas/testesUnitarios/CalculadoraDescontoTest.java
- *
- * Flora, percebi que tem um caso que não estamos cobrindo -> cliente comum com compra
- * maior ou igual a R$ 100,00. A especificação só define o cliente comum abaixo de R$ 100
- * e o VIP em qualquer valor, assim fica sem um resultado esperado pra testar.
- * Posso adicionar esse caso?
  */
 public class AtividadeTestesUnitarios {
+    /*class CalculadoraDescontoTest {
+
+    @Test
+    void clienteComumComCompraMenorQueCemNaoTemDesconto() {
+        // Arrange
+        CalculadoraDesconto calculadora = new CalculadoraDesconto();
+
+        // Act
+        double resultado = calculadora.aplicarDesconto(50.0, false);
+
+        // Assert
+        assertEquals(50.0, resultado, 0.001);
+    }
+
+    @Test
+    void clienteVipGanhaDezPorCentoDeDesconto() {
+        // Arrange
+        CalculadoraDesconto calculadora = new CalculadoraDesconto();
+
+        // Act
+        double resultado = calculadora.aplicarDesconto(200.0, true);
+
+        // Assert
+        assertEquals(180.0, resultado, 0.001);
+    }
+
+    @Test
+    void valorNegativoDeveLancarErro() {
+        // Arrange
+        CalculadoraDesconto calculadora = new CalculadoraDesconto();
+
+        // Act + Assert
+        assertThrows(IllegalArgumentException.class, () -> calculadora.aplicarDesconto(-10.0, false));
+    }
+}*/
 }
